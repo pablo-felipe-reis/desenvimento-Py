@@ -1,0 +1,28 @@
+num1= 5
+num2= 3.5
+
+print (type(num1))
+print (type(num2))
+
+a = float(num1) 
+print (a)
+print(type(a))
+
+b = int (num2)
+print(b)
+print (type(b))
+
+
+num3= 6 
+num4 =7
+
+print (type(num3))
+print (type(num4))
+
+a = float(num3) 
+print (a)
+print(type(a))
+
+b = int (num4)
+print(b)
+print (type(b))
